@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MDN Website</title>
+    <!-- font awesome cdn -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     
+    <!-- custom style sheet link -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- header start -->
+   <div class="wrapper container">
+    <header>
+    <div class="wrapper header">
+        <div class="logo">
+            <img src="./imgs/mdn logo.png" alt="logo">
+        </div>
+        <div class="navbar">
+        <nav>
+            <!-- dropdown html 1  -->
+              <select style="width: 90px;" name="html" class="html">              
+                <option value="html" selected>HTML</option>  
+       
+                <option value="HTML Refrence" style="color: gray;">HTML Refrence</option>
+                    <option value="Elements">Elements</option>
+                    <option value="gattributes">Global attributes</option>
+                    <option value="attributes">Attributes</option>
+                    <option value="See all....">See all....</option>
+                </select>
+
+             <!-- dropdown css 2 -->
+               <select style="width: 90px;" name="css" class="css">
+                  <option value="css" selected>CSS</option>
+                  <option value="properties">Properties</option>
+                  <option value="Selectors">Selectors</option>
+                  <option value="At Rules">At Rules</option>
+                  <option value="Values">Values</option>
+                  <option value="See all....">See all....</option>
+               </select>
+
+
+               <!-- dropdown javascript 3 -->
+               <select style="width: 90px;" name="javascript" class="javascript">
+                  <option value="Javascript" selected>Javascript</option>
+                  <option value="Functions">Functions</option>
+                  <option value="Statements & declarations">Statements & declarations</option>
+                  <option value="Expressions & operators">Expressions & operators</option>
+                  <option value="Standard built-in objects">Standard built-in objects</option>
+                  <option value="See all....">See all....</option>
+               </select>
+
+               <!-- dropdown Web AIPs 4 -->
+               <select style="width: 90px;" name="web aips" class="web aips">
+                  <option value="Web AIPs" selected>Web AIPs</option>
+                  <option value="File system API">File system API</option>
+                  <option value="Fetch API">Fetch API</option>
+                  <option value="Geolocation API">Geolocation API</option>
+                  <option value="HTML DOM API">HTML DOM API</option>
+                  <option value="Push API">Push API</option>
+                  <option value="Service worker API">Service worker API</option>
+                  <option value="See all....">See all....</option>
+               </select>
+
+               <!-- dropdown css 2 -->
+               <select style="width: 90px;" name="css" class="css">
+                  <option value="css" selected>CSS</option>
+                  <option value="properties">Properties</option>
+                  <option value="Selectors">Selectors</option>
+                  <option value="At Rules">At Rules</option>
+                  <option value="Values">Values</option>
+                  <option value="See all....">See all....</option>
+               </select>
+
+               <!-- dropdown All 5 -->
+               <select style="width: 90px;" name="all" class="all">
+                  <option value="all" selected>ALL</option>
+                  <option value="Accessibility">Accessibility</option>
+                  <option value="HTTP">HTTP</option>
+                  <option value="URI">URI</option>
+                  <option value="Web extensions">Web extensions</option>
+                  <option value="WebAssembly">WebAssembly</option>
+                  <option value="WebDriver">WebDriver</option>
+                  <option value="See all....">See all....</option>
+               </select>
+
+               <!-- dropdown learn 6 -->
+               <select style="width: 90px;" name="learn" class="learn">
+                  <option value="learn" selected>Learn</option>
+                  <option value="Structuring content with HTML module">Structuring content with HTML module</option>
+                  <option value="CSS styling basics module">CSS styling basics module</option>
+                  <option value="CSS layout module">CSS layout module</option>
+                  <option value="Dynamic scripting with JavaScript module">Dynamic scripting with JavaScript module</option>
+               </select>
+
+               <!-- dropdown tools 7 -->
+               <select style="width: 90px;" name="tools" class="tools">  
+                  <option value="Tools" selected>Tools</option>
+                  <option value="Border-image generator">Border-image generator</option>
+                  <option value="Border-radius generator">Border-radius generator</option>
+                  <option value="Box-shadow generator">Box-shadow generator</option>
+                  <option value="Color format converter">Color format converter</option>
+                  <option value="Color mixer">Color mixer</option>
+                  <option value="Shape generator">Shape generator</option>
+               </select>
+
+               <!-- dropdown about 8 -->
+               <select style="width: 100px;" name="about" class="about">
+                  <option value="About MDN" selected>About MDN</option>
+                  <option value="Advertise with us">Advertise with us</option>
+                  <option value="Community">Community</option>
+                  <option value="MDN on GitHub">MDN on GitHub</option>
+               </select>
+
+               <!-- blog 9 -->
+                <a href="" style="border: 1px solid white; background-color: white;">Blog</a>
+        </nav>
+        </div>
+
+        <!-- menu icon -->
+         <a href="" class="icon1"><i class="fa-solid fa-list"></i></a>
+
+        <!-- search icon -->
+         <i class="fa-solid fa-magnifying-glass icon2" style="width: 70px; border: 1px solid white; height: 20px; background-color: white; padding-left: 40px; border-radius: 20px;"></i>
+
+         <!-- save icon -->
+          <i class="fa-solid fa-arrow-down icon3" style="color: black;"></i>
+    </div>
+
+
+
+    <div class="wrapper heading">
+        <a href="">Web ></a>
+        <a href="">HTML ></a>
+        <a href="">Refrence ></a>
+        <a href="">Element ></a>
+
+        <span class="Theme">
+            <select>
+                <option value="Theme" selected>Theme</option>
+                <option value="Theme">OS default</option>
+                <option value="Theme">Light</option>
+                <option value="Theme">Dark</option>
+            </select>
+        </span>
+    </div>
+    
+   </header>
+
+   <!-- header end -->
+
+   <!-- content start -->
+
+      <div class="wrapper container2">
+
+        <div class="sidebox">
+            <input type="text" placeholder="Filter">
+            <h4>HTML</h4>
+            <br>
+            <div class="guides">
+               <details>
+                  <summary style="cursor: pointer; height: 20px; width: 170px;">Guides</summary>
+                  <br>
+                  <ul>
+                     <li>Cheatsheet</li>
+                     <li>Comments</li>
+                     <li>Constraint Validtion</li>
+                     <li>Content Categories</li>
+                     <li>Date and time formats</li>
+                     <li>Microdata</li>
+                     <li>Microformats</li>
+                     <li>Quicks and standards modes</li>
+                     <li>Responsive images</li>
+                  </ul>
+               </details>
+            </div>
+               
+            <ol>
+               <li><a href=""><b><h4>How to</h4></b></a></li>
+               <li><a href="">Define terms with HTML</a></li>
+               <li><a href="">Use attributes</a></li>
+               <li><a href="">Use cross-origin image</a></li>
+               <li><a href="">Author fast-loading HTML pages</a></li>
+               <li><a href="">Add a hitmap on top of an image</a></li>
+               <li><a href="">Add Javascript</a></li>
+
+                 <br>
+               <details>
+                  <br>
+                  <summary style="cursor: pointer; height: 20px; width: 170px;">Refrence</summary>
+                  <ol>
+                     <li><a href="">a</a></li>
+                     <li><a href="">abbr</a></li>
+                     <li><a href="">acronym</a></li>
+                     <li><a href="">address</a></li>
+                     <li><a href="">area</a></li>
+                     <li><a href="">article</a></li>
+                     <li><a href="">aside</a></li>
+                     <li><a href="">audio</a></li>
+                     <li><a href="">b</a></li>
+                     <li><a href="">base</a></li>
+                     <li><a href="">bdi</a></li>
+                     <li><a href="">bdo</a></li>
+                     <li><a href="">big</a></li>
+                     <li><a href="">blockquote</a></li>
+                     <li><a href="">body</a></li>
+                     <li><a href="">br</a></li>
+                     <li><a href="">button</a></li>
+                     <li><a href="">canvas</a></li>
+                     <li><a href="">caption</a></li>
+                     <li><a href="">center</a></li>
+                     <li><a href="">cite</a></li>
+                     <li><a href="">code</a></li>
+                     <li><a href="">col</a></li>
+                     <li><a href="">colgroup</a></li>
+                     <li><a href="">data</a></li>
+                     <li><a href="">datalist</a></li>
+                     <li><a href="">dd</a></li>
+                     <li><a href="">del</a></li>
+                     <li><a href="">var</a></li>
+                     <li><a href="">video</a></li>
+                     <li><a href="">wbr</a></li>
+                  </ol>
+               </details>
+                        <br>
+               <details>
+                  <summary style="cursor: pointer; height: 20px; width: 170px;">Attributes</summary>
+                  <ol>
+                     <br>
+                     <li><a href="">accept</a></li>
+                     <li><a href="">autocomplete</a></li>
+                     <li><a href="">capture</a></li>
+                     <li><a href="">content</a></li>
+                     <li><a href="">cross-origin</a></li>
+                     <li><a href="">dirname</a></li>
+                     <li><a href="">disabled</a></li>
+                     <li><a href="">elementtiming</a></li>
+                     <li><a href="">for</a></li>
+                     <li><a href="">from</a></li>
+                     <li><a href="">max</a></li>
+                     <li><a href="">max-length</a></li>
+                     <li><a href="">min</a></li>
+                     <li><a href="">min-length</a></li>
+                     <li><a href="">multiple</a></li>
+                     <li><a href="">pattern</a></li>
+                     <li><a href="">placeholder</a></li>
+                     <li><a href="">required</a></li>
+                     <li><a href="">size</a></li>
+                     <li><a href="">step</a></li>
+                  </ol>
+               </details>
+                      <br>
+               <details>
+                  <summary style="cursor: pointer; height: 20px; width: 170px;">Global Attributes</summary>
+                  <ol>
+                     <br>
+                     <li><a href="">accesskey</a></li>
+                     <li><a href="">autocapitalize</a></li>
+                     <li><a href="">autocorrect</a></li>
+                     <li><a href="">autofocus</a></li>
+                     <li><a href="">class</a></li>
+                     <li><a href="">contenteditable</a></li>
+                     <li><a href="">dir</a></li>
+                     <li><a href="">draggable</a></li>
+                     <li><a href="">exportparts</a></li>
+                     <li><a href="">hidden</a></li>
+                     <li><a href="">inert</a></li>
+                     <li><a href="">inputmode</a></li>
+                     <li><a href="">vitemid</a></li>
+                     <li><a href="">is</a></li>
+                     <li><a href="">translate</a></li>
+                     <li><a href="">tabindex</a></li>
+                     <li><a href="">slot</a></li>
+                     <li><a href="">spellcheck</a></li>
+                  </ol>
+               </details>
+                         <br>
+               <details>
+                  <summary style="cursor: pointer; height: 20px; width: 170px;">Attributes by Element</summary>
+                  <ol>
+                     <br>
+                     <li><a href="">input-type</a></li>
+                     <li><a href="">script-type</a></li>
+                     <li><a href="">meta-name</a></li>
+                     <li><a href="">meta-http-equiv</a></li>
+                  </ol>
+                  </details>
+
+                  <br>
+               <details>
+                 <summary style="cursor: pointer; height: 20px; width: 170px;">Attributes Value</summary>
+                     <ol>
+                        <br>
+                        <li><a href="">relkeywords</a></li>
+                     </ol>
+                  
+               </details>
+            </ol>
+        </div>
+         <!-- content end -->
+
+         <!-- center box start -->
+         
+         <div class="center">
+            <h1>HTML Elements Refrence</h1>
+            <p>This page lists all the <a href="" style="color: blue;">HTML elements</a>, which are created using <a href="" style="color: blue;">tags</a>.</p>
+            <p>They are grouped by function to help you find what you have in mind easily. An alphabetical list of all elements is provided in the sidebar on every element's page as well as this one.</p>
+            <div class="note">
+               <h3>Note:</h3>
+                For more information about the basics of HTML elements and attributes, see Anatomy of an HTML element.
+            </div>
+
+                <div class="box">
+                  <h1 style="font-size: xx-large;">Main Root</h1>
+                  <br>
+                  <table>
+                     <tr>
+                        <th class="small">Element</th>
+                        <th class="long">Description</th>
+                     </tr>
+                        
+                     <tr>
+                        <td class="small"><center>&lt;html&gt;</center></td>
+                        <td class="long">Represents the root (top-level element) of an HTML document, so it is also referred to as the root element. All other elements must be descendants of this element.</td>
+                     </tr>
+
+                  </table>
+                </div>
+                 <div class="box2">
+                  <h1>Document metadata</h1>
+                  <p>Metadata contains information about the page. This includes information about styles, scripts and data to help software (<a href="">search engines, browsers,</a> etc.) use and render the page. Metadata for styles and scripts may be defined in the page or linked to another file that has the information.</p>
+                     <br>
+                  <table>
+                     <tr>
+                        <th class="small">Element</th>
+                        <th class="long">Description</th>
+                     </tr>
+                        
+                     <tr>
+                        <td class="small"><center>&lt;base&gt;</center></td>
+                        <td class="long">Specifies the base URL to use for all relative URLs in a document. There can be only one such element in a document.</td>
+                     </tr>
+
+                     <tr>
+                        <td class="small"><center>&lt;head&gt;</center></td>
+                        <td class="long">Contains machine-readable information (metadata) about the document, like its title, scripts, and style sheets.</td>
+                     </tr>
+
+                     <tr>
+                        <td class="small"><center>&lt;link&gt;</center></td>
+                        <td class="long">Specifies relationships between the current document and an external resource. This element is most commonly used to link to CSS but is also used to establish site icons (both "favicon" style icons and icons for the home screen and apps on mobile devices) among other things.</td>
+                     </tr>
+
+                     <tr>
+                        <td class="small"><center>&lt;meta&gt;</center></td>
+                        <td class="long">Represents metadata that cannot be represented by other HTML meta-related elements, like base, link, script, style and title.</td>
+                     </tr>
+
+
+                     <tr>
+                        <td class="small"><center>&lt;style&gt;</center></td>
+                        <td class="long">Contains style information for a document or part of a document. It contains CSS, which is applied to the contents of the document containing this element.</td>
+                     </tr>
+
+                     <tr>
+                        <td class="small"><center>&lt;title&gt;</center></td>
+                        <td class="long">Defines the document's title that is shown in a browser's title bar or a page's tab. It only contains text; HTML tags within the element, if any, are also treated as plain text.</td>
+                     </tr>
+                  </table>
+                    <br>
+                  <div class="box3">
+                  <h1 style="font-size: xx-large;">Sectioning Root</h1>
+                  <br>
+                  <table>
+                     <tr>
+                        <th class="small">Element</th>
+                        <th class="long">Description</th>
+                     </tr>
+                        
+                     <tr>
+                        <td class="small"><center>&lt;body&gt;</center></td>
+                        <td class="long">Represents the content of an HTML document. There can be only one such element in a document.</td>
+                     </tr>
+
+                  </table>
+                    <br>
+                  <div class="box4">
+                  <h1 style="font-size: xx-large;">Content sectioning</h1>
+                  
+                 <p>Content sectioning elements allow you to organize the document content into logical pieces. Use the sectioning elements to create a broad outline for your page content, including header and footer navigation, and heading elements to identify sections of content.</p>
+                 </div>
+                 <table>
+                     <tr>
+                        <th class="small">Element</th>
+                        <th class="long">Description</th>
+                     </tr>
+                        
+                     <tr>
+                        <td class="small"><center>&lt;address&gt;</center></td>
+                        <td class="long">Indicates that the enclosed HTML provides contact information for a person or people, or for an organization.</td>
+                     </tr>
+
+                     <tr>
+                        <td class="small"><center>&lt;articel&gt;</center></td>
+                        <td class="long">Represents a self-contained composition in a document, page, application, or site, which is intended to be independently distributable or reusable (e.g., in syndication). Examples include a forum post, a magazine or newspaper article, a blog entry, a product card, a user-submitted comment, an interactive widget or gadget, or any other independent item of content.</td>
+                     </tr>
+
+                     <tr>
+                        <td class="small"><center>&lt;aside&gt;</center></td>
+                        <td class="long">Represents a portion of a document whose content is only indirectly related to the document's main content. Asides are frequently presented as sidebars or call-out boxes.</td>
+                     </tr>
+
+                     <tr>
+                        <td class="small"><center>&lt;footer&gt;</center></td>
+                        <td class="long">Represents a footer for its nearest ancestor sectioning content or sectioning root element. A <footer> typically contains information about the author of the section, copyright data, or links to related documents.</td>
+                     </tr>
+
+                     <tr>
+                        <td class="small"><center>&lt;header&gt;</center></td>
+                        <td class="long">Represents introductory content, typically a group of introductory or navigational aids. It may contain some heading elements but also a logo, a search form, an author name, and other elements.</td>
+                     </tr>
+
+                     <tr>
+                        <td class="small"><center>&lt;h1,&gt; &lt;h2,&gt; &lt;h3,&gt; &lt;h4,&gt; &lt;h5,&gt; &lt;h6,&gt; </center></td>
+                        <td class="long">Represent six levels of section headings. h1 is the highest section level and h6 is the lowest.</td>
+                     </tr>
+                  </table> 
+             </div> 
+          </div>
+
+
+     <!-- center box end -->
+          
+             <!--right box  -->
+
+             <div class="rightbox">
+               <h2>In this article</h2>
+               <ol>
+                  <li><a href="">Main root</a></li>
+                  <li><a href="">Document metadata</a></li>
+                  <li><a href="">Sectioning root</a></li>
+                  <li><a href="">Content sectioning</a></li>
+                  <li><a href="">Text content</a></li>
+                  <li><a href="">Inline text semantics</a></li>
+                  <li><a href="">Image and multimedia</a></li>
+                  <li><a href="">Embedded content</a></li>
+                  <li><a href="">SVG and MathML</a></li>
+                  <li><a href="">Scripting</a></li>
+                  <li><a href="">Demarcating edits</a></li>
+                  <li><a href="">Table content</a></li>
+                  <li><a href="">Forms</a></li>
+                  <li><a href="">Interactive elements</a></li>
+                  <li><a href="">Web Components</a></li>
+                  <li><a href="">Obsolete and deprecated elements</a></li>
+                  <li><a href="">See also</a></li>
+               </ol>
+             </div>
+
+
+         <!-- </div> -->
+
+      <!-- </div> -->
+   </div>
+    
+
+</body>
+</html>
